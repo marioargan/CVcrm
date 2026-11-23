@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV</title>
+</head>
+
+<header>
+    <h1>Alta CV</h1>
+    <img src="doraimon.webp" alt="Foto del alumno para el curriculum">
+</header>
+
+<body>
+
+    <main>
+        <section>
+            <h2>Datos personales</h2>
+            <table>
+                <tr>
+                    <td>
+                        <p>Nombre *</p>
+                        <input alt="Nombre del alumno" type="text" placeholder="Mario">
+                    </td>
+                    <td>
+                        <p>Apellidos *</p>
+                        <input alt="Apellidos del alumno" type="text" placeholder="Garcia Argandoña">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Numero De Telefono *</p>
+                        <input alt="Numero de telefono del alumno" type="text" placeholder="123456789">
+                    </td>
+                    <td>
+                        <p>Correo Electronico</p>
+                        <input alt="Correo Electronico del alumno" type="text" placeholder="mario.blabla@gmail.com">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Direccion</p>
+                        <textarea alt="Direccion del alumno" type="text" placeholder="Carretera algo"></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Fecha de Nacimiento *</p>
+                        <input alt="Fecha de nacimiento del alumno" type="date">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>Sobre Mi</p>
+                        <textarea alt="Sobre mi del alumno" type="text"></textarea>
+                    </td>
+                </tr>
+
+            </table>
+        </section>
+    </main>
+    <section>
+        <table>
+            <tr>
+                <td>
+                    <details>
+                        <summary>Experiencia laboral</summary>
+                        <button alt="boton añadir plantilla de experiencia laboral"
+                            onclick="alert('Cada vez que pulses este boton te creara una plantilla para cada empresa que quieras')">Añadir</button>
+                        <table>
+                            <tr>
+                                <td>
+                                    <p>Empresa</p>
+                                    <input alt="Empresa en la que has trabajado" type="text">
+                                </td>
+                                <td>
+                                    <p>Puesto</p>
+                                    <input alt="Puesto en el que has trabajado" type="text">
+                                </td>
+                                <td>
+                                    <p>Periodo De Duracion</p>
+                                    <input alt="Periodo que has durado en la empresa" type="date">
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <p>Mas Informacion del puesto</p>
+                                    <textarea alt="Mas informacion de tu peusto de trabajo" type="text"></textarea>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <button
+                                        alt="boton de cancelar la informacion de experiencia laboral">Cancelar</button>
+                                    <button alt="boton de guardar los datos de tu experiencia laboral">Guardar</button>
+                                </td>
+                            </tr>
+                        </table>
+                    </details>
+                </td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <table>
+            <tr>
+                <td>
+                    <details>
+                        <summary>Titulacion</summary>
+                        <button alt="boton añadir plantilla de titulacion">Añadir</button>
+                        <table>
+                            <tr>
+                                <td>
+                                    <p>Centro</p>
+                                    <input type="text">
+                                </td>
+                                <td>
+                                    <p>Titulo</p>
+                                    <input type="text">
+                                </td>
+                                <td>
+                                    <p>Codigo Postal</p>
+                                    <input type="number">
+                                </td>
+                                <td>
+                                    <p>Fecha</p>
+                                    <input type="date">
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <p>Mas Informacion del puesto</p>
+                                    <textarea type="text"></textarea>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td colspan="4">
+                                    <input type="file">
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <button
+                                        alt="boton de cancelar la informacion de experiencia laboral">Cancelar</button>
+                                    <button alt="boton de guardar los datos de tu experiencia laboral">Guardar</button>
+                                </td>
+                            </tr>
+                        </table>
+                    </details>
+                </td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <details>
+            <summary>Aptitudes</summary>
+            <button>Añadir</button>
+            <p>Aptitud</p>
+            <input type="text">
+            <button alt="boton de cancelar la informacion de experiencia laboral">Cancelar</button>
+            <button alt="boton de guardar los datos de tu experiencia laboral">Guardar</button>
+        </details>
+    </section>
+
+    <section>
+        <details>
+            <summary>Informacion Adicional</summary>
+            <label for="carnet">¿Tienes carnet de conducir?</label>
+            <input type="checkbox" id="carnet">
+            <p>Mas Informacion</p>
+            <textarea type="text"></textarea>
+        </details>
+    </section>
+    <br>
+    <button>Enviar</button>
+</body>
+
+
+
+</html>
