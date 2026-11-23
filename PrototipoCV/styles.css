@@ -1,0 +1,81 @@
+body {
+    background-color: #f3f6f9;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    color: #1e293b;
+    margin: 0;
+    padding: 40px 20px; 
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+    margin-left: 200px;
+}
+
+
+
+#userimg{
+    border-radius: 100%;
+    display: flex; 
+    justify-content: center; 
+    border:solid black;
+    width: 100px; 
+    height: 100px; 
+
+}
+
+#secPrincipal {
+    font-size: 14px;
+    color: black;
+    background-color: #ffffff;
+    border-radius: 30px;
+    padding: 26px;
+    max-width: 800px;
+    margin-left: 200px;
+}
+
+#secExpLab{
+    font-size: 14px;
+    color: black;
+    background-color: #ffffff;
+    border-radius: 30px;
+    padding: 26px;
+    max-width: 800px;
+    margin-left: 200px;
+    margin-top: 20px;
+}
+
+#secTitulacion{
+    font-size: 14px;
+    color: black;
+    background-color: #ffffff;
+    border-radius: 30px;
+    padding: 26px;
+    max-width: 800px;
+    margin-left: 200px;
+    margin-top: 20px;
+}
+
+#secAptitudes{
+    font-size: 14px;
+    color: black;
+    background-color: #ffffff;
+    border-radius: 30px;
+    padding: 26px;
+    max-width: 800px;
+    margin-left: 200px;
+    margin-top: 20px;
+}
+
+#secInfAdic{
+    font-size: 14px;
+    color: black;
+    background-color: #ffffff;
+    border-radius: 30px;
+    padding: 26px;
+    max-width: 800px;
+    margin-left: 200px;
+    margin-top: 20px;
+}
