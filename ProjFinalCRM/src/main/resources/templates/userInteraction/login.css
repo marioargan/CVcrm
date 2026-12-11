@@ -1,0 +1,111 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.contenedor {
+  width: 100%;
+  max-width: 420px;
+}
+
+.etiqueta {
+  font-size: 11px;
+  font-weight: bold;
+  color: #3b82f6;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+h1 {
+  font-size: 28px;
+  color: #0b345b;
+  margin-bottom: 8px;
+}
+
+.subtitulo {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 28px;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  color: #0b345b;
+  margin-bottom: 6px;
+}
+
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 18px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+.opciones {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+  font-size: 13px;
+}
+
+.recordar {
+  font-weight: normal;
+  color: #475569;
+  margin-bottom: 0;
+  cursor: pointer;
+}
+
+.opciones a {
+  color: #1d63b8;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  background-color: #0b345b;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #082746;
+}
+
+.aviso {
+  margin-top: 20px;
+  padding: 14px;
+  background-color: #eff6ff;
+  border: 1px solid #dbeafe;
+  border-radius: 10px;
+  font-size: 12px;
+  color: #1e40af;
+}

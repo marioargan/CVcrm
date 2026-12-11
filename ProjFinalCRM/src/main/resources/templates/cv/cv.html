@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/cv/cvstyles.css">
+    <title>CV</title>
+</head>
+
+<header>
+    <img id="userimg" src="/cv/doraimon.webp" alt="Foto del alumno para el curriculum">
+    <h1>Alta CV</h1>
+
+</header>
+
+<body>
+
+    <main>
+        <section id="secPrincipal">
+            <h2>Datos personales</h2>
+            <form>
+
+                <div class="fila">
+                    <div>
+                        <label class="campo">Nombre *</label>
+                        <input type="text" placeholder="Mario">
+                    </div>
+                    <div>
+                        <label class="campo">Apellidos *</label>
+                        <input type="text" placeholder="Garcia Argandoña">
+                    </div>
+                </div>
+
+
+                <div class="fila">
+                    <div>
+                        <label class="campo">Numero De Telefono *</label>
+                        <input type="text" placeholder="123456789">
+                    </div>
+                    <div>
+                        <label class="campo">Correo Electronico</label>
+                        <input type="text" placeholder="mario.blabla@gmail.com">
+                    </div>
+                </div>
+
+
+                <label class="campo">Direccion</label>
+                <input type="text" placeholder="Carretera algo">
+
+                <label class="campo">Fecha de Nacimiento *</label>
+                <input type="date">
+
+                <label class="campo">Sobre Mi</label>
+                <textarea></textarea>
+            </form>
+        </section>
+    </main>
+
+
+    <section id="secExpLab">
+        <details>
+            <summary>
+                <span class="titulo-summary">Experiencia laboral</span>
+                <span>V</span>
+                <button type="button" class="btn-anadir" onclick="agregarBloque(event, 'exp')">Añadir</button>
+            </summary>
+            <div id="contenedor-exp"></div>
+        </details>
+    </section>
+
+
+    <section id="secTitulacion">
+        <details>
+            <summary>
+                <span class="titulo-summary">Titulacion</span>
+                <span>V</span>
+                <button type="button" class="btn-anadir" onclick="agregarBloque(event, 'tit')">Añadir</button>
+            </summary>
+            <!-- Vacío al principio: no se muestra nada hasta pulsar Añadir -->
+            <div id="contenedor-tit"></div>
+        </details>
+    </section>
+
+
+    <section id="secAptitudes">
+        <details>
+            <summary>
+                <span class="titulo-summary">Aptitudes</span>
+                <span>V</span>
+                <button type="button" class="btn-anadir" onclick="agregarBloque(event, 'apt')">Añadir</button>
+            </summary>
+            <div id="contenedor-apt"></div>
+        </details>
+    </section>
+
+
+    <section id="secInfAdic">
+        <details>
+            <summary>
+                <span class="titulo-summary">Informacion Adicional</span>
+                <p>V</p>
+            </summary>
+            <div >
+                <label class="campo-checkbox">¿Tienes carnet de conducir?<input type="checkbox" id="carnet"></label>
+                
+            </div>
+            <label class="campo">Mas Informacion</label>
+            <textarea type="text" id="masInfo"></textarea>
+        </details>
+    </section>
+
+
+    <br>
+    <button type="submit" class="btn-enviar" alt="boton de enviar el cv">Enviar</button>
+    <script src="/cv/cvjavascript.js"></script>
+</body>
+
+</html>
